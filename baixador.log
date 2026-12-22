@@ -1,0 +1,73 @@
+2026-12-03 13:15:27,702 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 14:48:41,842 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 14:49:09,967 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 14:51:33,525 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 15:41:22,387 INFO Pasta de destino: C:\Users\victo\AppData\Local\Temp\teste_wav_baixador | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 15:41:24,130 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 15:41:24,603 ERROR ERROR: [youtube] BaW_jenozKc: This video is unavailable
+2026-12-03 15:41:24,603 ERROR Falha ao baixar {'url': 'https://www.youtube.com/watch?v=BaW_jenozKc', 'title': 'Teste WAV', 'artist': 'yt-dlp', 'duration': None, 'subfolder': ''}
+Traceback (most recent call last):
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1728, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1863, in __extract_info
+    ie_result = ie.extract(url)
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\extractor\common.py", line 764, in extract
+    ie_result = self._real_extract(url)
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\extractor\youtube\_video.py", line 4103, in _real_extract
+    self.raise_no_formats(reason, expected=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\extractor\common.py", line 1271, in raise_no_formats
+    raise ExtractorError(msg, expected=expected, video_id=video_id)
+yt_dlp.utils.ExtractorError: [youtube] BaW_jenozKc: This video is unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\app.py", line 340, in run_item
+    ydl.extract_info(url, download=True)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1717, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1746, in wrapper
+    self.report_error(str(e), e.format_traceback())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1162, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\victo\Documents\baixar-musicas-windows\baixar-musicas\venv\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1100, in trouble
+    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())
+yt_dlp.utils.DownloadError: ERROR: [youtube] BaW_jenozKc: This video is unavailable
+2026-12-03 15:41:33,951 INFO Pasta de destino: C:\Users\victo\AppData\Local\Temp\teste_wav_baixador | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 15:41:36,813 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 15:42:18,545 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 17:12:30,888 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 18:14:00,746 INFO Pasta de destino: C:\Users\victo\AppData\Local\Temp\teste_capa_app_wav | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 18:14:02,738 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 18:14:15,600 INFO Pasta de destino: C:\Users\victo\AppData\Local\Temp\teste_capa_app_mp3 | formato: MP3 | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 18:14:16,775 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 18:14:52,345 INFO Pasta de destino: C:\Users\victo\AppData\Local\Temp\teste_capa_app_mp3 | formato: MP3 | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 18:14:53,350 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 18:58:50,619 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 18:59:03,173 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 19:02:07,519 INFO Pasta de destino: C:\Users\victo\Music\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 19:14:22,285 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-03 19:14:37,172 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 19:15:07,890 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-03 21:32:44,921 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-04 09:55:18,834 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-04 09:55:57,516 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-07 12:29:09,291 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-07 12:30:07,733 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-08 12:17:36,865 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-08 12:22:15,364 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-08 15:58:27,988 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-08 15:58:51,013 WARNING Unable to extract metadata: ffprobe not found. Please install or provide the path using --ffmpeg-location
+2026-12-08 16:00:52,515 WARNING Unable to extract metadata: ffprobe not found. Please install or provide the path using --ffmpeg-location
+2026-12-08 16:01:35,377 WARNING Unable to extract metadata: ffprobe not found. Please install or provide the path using --ffmpeg-location
+2026-12-10 13:16:19,418 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-10 13:17:48,741 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-10 13:18:35,113 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-10 13:18:52,802 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+2026-12-10 18:51:29,210 INFO Pasta de destino: C:\Users\victo\Music\Downloads\NA | formato: WAV | ffmpeg: C:\Users\victo\.baixador\bin
+2026-12-10 18:52:06,410 WARNING [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one

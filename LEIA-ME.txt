@@ -1,0 +1,27 @@
+BAIXAR MÚSICAS (Windows 10)
+===========================
+
+O que precisa ter instalado: só o Python 3.
+  - Baixe em https://www.python.org/downloads/
+  - Na instalação, marque a opção "Add python.exe to PATH".
+
+Como usar
+  1. Extraia esta pasta do .zip em algum lugar (ex.: Documentos). Não rode de dentro do .zip.
+  2. Dê dois cliques em  iniciar.bat
+     - Na primeira vez ele instala tudo sozinho (leva 1 a 2 minutos, precisa de internet).
+     - Depois abre o baixador no navegador.
+  3. Pesquise uma música (YouTube ou SoundCloud) ou cole um link do Spotify, SoundCloud ou YouTube.
+     Para playlists do Spotify, cole o link e clique em "Baixar tudo".
+
+Onde ficam as músicas
+  C:\Users\<seu usuário>\Music\Downloads\NA   (as playlists vão para uma subpasta)
+  Para trocar a pasta, defina a variável de ambiente BAIXADOR_DIR com o caminho desejado.
+  O áudio é salvo em WAV (PCM sem perdas, ótimo para Rekordbox/Serato), com a capa do vídeo embutida.
+  Para voltar a MP3, defina a variável de ambiente BAIXADOR_FORMATO=mp3.
+
+Para desligar
+  Feche a janela "Baixar Musicas - servidor" que fica minimizada na barra de tarefas.
+
+Se parar de funcionar
+  - O YouTube muda sempre. Dê dois cliques em  atualizar.bat  e abra o iniciar.bat de novo.
+  - Se der erro, abra o arquivo baixador.log (nesta pasta) e mande o final dele para quem fez o app.
